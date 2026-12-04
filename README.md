@@ -22,7 +22,7 @@ A Python-based student performance analysis application that calculates academic
 
 - Python
 - CSV
-- Matplotlib
+- Matplotlib    
 - OpenPyXL
 
 ## Project Structure
