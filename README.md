@@ -4,7 +4,7 @@
 A Python-based student performance analysis application that calculates academic results, evaluates student performance, compares multiple students, and generates visual reports.
 
 ## Features
-
+ 
 - Single student performance analysis
 - Multiple student management
 - Automatic grade calculation
